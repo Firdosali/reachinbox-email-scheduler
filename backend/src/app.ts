@@ -15,6 +15,7 @@ import { buildBullBoardRouter } from "./queues/bullboard";
 import { ensureAuthenticated } from "./middleware/auth.middleware";
 
 const app = express();
+app.set("trust proxy", 1);
 
 app.use(
   cors({
